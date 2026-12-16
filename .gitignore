@@ -221,7 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-
 # Local data and generated files not intended for GitHub
 .DS_Store
 /data/*
