@@ -4,8 +4,17 @@ This is my GitHub for Assignment 2!
 # Data
 
 This repository contains two sets of raw Citi Bike data. Both are stored in /data. Both datasets pulled from CitiBikeNYC.com (https://citibikenyc.com/system-data). The rows of data are each individual Citi Bike ride, so there is a lot of data. 
+
 1. Data from June of each year from 2013-2026. This data has already been cleaned and concatonated (during Assignment 1). The resulting data can be found in /outcomes in a file called all_data.csv. The initial cleaning can be found in Citibike_June_2.ipynb. 
-2. Data from every month from June 2025-Oct 2026. This data was cleaned and concatonated in chucks over the course of this assigment. They are in files labled Citibike_2025-6&7.ipynb, Citibike_2025-8&9.ipynb, Citibike_2025-10&11&12.ipynb, Citibike_2026-1&2&3.ipynb, Citibike_2026-4&5.ipynb, Citibike_2026-6&7.ipynb, and Citibike_2026-8&9&10.ipynb. 
+
+A sample of this cleaned data can be found in /samples, called all_data_sample.csv.
+
+2. Data from every month from June 2025-Oct 2026. This data was cleaned and concatonated in chucks over the course of this assigment. The cleaning can be found in files labled Citibike_2025-6&7.ipynb, Citibike_2025-8&9.ipynb, Citibike_2025-10&11&12.ipynb, Citibike_2026-1&2&3.ipynb, Citibike_2026-4&5.ipynb, Citibike_2026-6&7.ipynb, and Citibike_2026-8&9&10.ipynb. 
+
+A sample of this cleaned data can be found in /samples, called monthly-data-sample.csv.
+
+A sample of what the raw data looks like can be found in /samples, called data_2019_sample.csv and data_2026_sample.csv.
+
 
 This repository also contains two other sets of raw data.
 1. Data from Citi Bike prices over time from 2013-2026. This data was created manually using the WayBackMachine to historically record the prices of Citi Bike memberships and rides during June of each year from 2013-2026. It is called citi_bike_prices.csv
@@ -44,3 +53,21 @@ The visual, Average-Annual-Change.png, maps the average annual rate of change in
 The first is a line chart demonstrating the mean and median cost of a Citi Bike ride taken by a member on an e-bike, compared the the cap of $3.65 for rides of that type. The data used for this map can be found in /outcomes in Mean&MedianCost-Per_Month.csv. It was cleaned and finished in Google Sheets here under the tab “Month_Mean_Median.”
 
 The visual, Mean-Median-Price.png, maps the average annual rate of change in Citi Bikes since 2013 by NYC community district.
+
+# Outputs
+
+There are outputs for each analysis, as noted above. They can be found in /data.
+
+# Running the Analysis Yourself
+
+You can run the analysis yourself. To do so, you'll need the following installed on your computer:
+
+Python 3
+
+# Licensing
+
+All code in this repository is available under the MIT License. The data file in the output/ directory is available under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. All files in the data/ directory are released into the public domain.
+
+# Feedback / Questions?
+
+Contact Emily Smith at emily.smith15@journalism.cuny.edu.

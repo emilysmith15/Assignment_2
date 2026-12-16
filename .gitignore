@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local data and generated files not intended for GitHub
+.DS_Store
+/data/*
+!/data/citi_bike_prices.csv
+!/data/cpi-index.csv
+!/data/nyc_cds.geojson
+/outcomes/ebike_member_rides.csv
